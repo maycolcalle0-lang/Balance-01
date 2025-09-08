@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Balance de Ventas – Turno (App)</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f172a" />
+</head>
+<body>
+  <h1>Balance de Ventas – Turno</h1>
+  <p>Tu aplicación está lista 🚀</p>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js')
+        .then(()=>console.log('SW registrado'))
+        .catch(err=>console.error('Error SW', err));
+    }
+  </script>
+</body>
+</html>
